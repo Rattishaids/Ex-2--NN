@@ -1,4 +1,4 @@
-<H3>Name:RATTISH KUMAR SS</H3>
+<H3>Name:RATTISH KUMAR SS </H3>
 <H3>Register no. 212224230223</H3>
 <H3>Date: 18/11/26</H3>
 <H3>Experiment No. 2 </H3>
